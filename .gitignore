@@ -1,0 +1,16 @@
+# secrets
+.env
+# virtual environment
+.venv/
+venv/
+# python caches
+__pycache__/
+*.pyc
+# embedding model caches / local tooling
+.cache/
+# the brief itself (PDFs are not accepted in the repository)
+*.pdf
+# charts are optional and must not be committed
+*.png
+*.jpg
+*.svg
